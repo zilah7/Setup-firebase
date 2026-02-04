@@ -1,0 +1,5 @@
+{
+  "name": "FireGenius AI Notes",
+  "description": "A sophisticated note-taking application powered by Firebase for secure authentication and real-time synchronization, enhanced with Gemini AI for intelligent summarization and content generation.",
+  "requestFramePermissions": []
+}
